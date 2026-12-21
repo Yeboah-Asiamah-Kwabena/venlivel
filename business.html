@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business & Wholesale — VEN LIVEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="contact-strip">
+      <a href="tel:+2348012345678"><i class="fas fa-phone"></i>+234 801 234 5678</a>
+      <a href="mailto:hello@venlivel.com"><i class="fas fa-envelope"></i>hello@venlivel.com</a>
+    </div>
+    <div>Official Brand &amp; Product Catalogue</div>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="logo">VEN<span>LIVEL</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="collections.html">Collections</a>
+        <a href="about.html">About Us</a>
+        <a href="craftsmanship.html">Craftsmanship</a>
+        <a href="custom-orders.html">Custom Orders</a>
+        <a href="business.html" class="active">Business</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="whatsapp-btn" data-wa="Hello VEN LIVEL, I would like to make an enquiry." target="_blank">
+          <i class="fab fa-whatsapp"></i><span>WhatsApp Us</span>
+        </a>
+        <button class="hamburger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="section-eyebrow">For Businesses</div>
+    <h1>Business &amp; Wholesale Enquiries</h1>
+    <p>Bulk orders, wholesale supply, corporate gifts, custom manufacturing and business partnerships — all tailored to your organisation.</p>
+  </section>
+
+  <section>
+    <div class="section-header reveal">
+      <div class="section-eyebrow">How We Serve Businesses</div>
+      <h2>Partnership Opportunities</h2>
+      <p>VEN LIVEL works with retailers, corporates, hotels, institutions and distributors. Here's how we can support your business.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature reveal">
+        <div class="feature-icon"><i class="fas fa-boxes"></i></div>
+        <h3>Bulk Orders</h3>
+        <p>Large-volume manufacturing with consistent quality and competitive pricing.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon"><i class="fas fa-store"></i></div>
+        <h3>Wholesale Supply</h3>
+        <p>Reliable supply for retailers and distributors, with flexible order quantities.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon"><i class="fas fa-gift"></i></div>
+        <h3>Corporate Gifts</h3>
+        <p>Branded gift sets for clients, staff and events — fully customisable.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon"><i class="fas fa-cogs"></i></div>
+        <h3>Custom Manufacturing</h3>
+        <p>Products built to your specification, from design through to delivery.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+        <h3>Business Partnerships</h3>
+        <p>Long-term supply agreements and strategic partnerships.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon"><i class="fas fa-truck"></i></div>
+        <h3>Nationwide &amp; Export</h3>
+        <p>Delivery across Nigeria and export to international markets.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: var(--white);">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Start a Conversation</div>
+      <h2>Business Enquiry Form</h2>
+      <p>Tell us about your business and requirements. Our business team will respond within 24 hours.</p>
+    </div>
+    <div class="form-wrap">
+      <div class="form-card reveal">
+        <form id="businessForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="bizCompany">Company Name *</label>
+              <input type="text" id="bizCompany" placeholder="Your company" required>
+            </div>
+            <div class="form-group">
+              <label for="bizContact">Contact Person *</label>
+              <input type="text" id="bizContact" placeholder="Full name" required>
+            </div>
+            <div class="form-group">
+              <label for="bizEmail">Email Address *</label>
+              <input type="email" id="bizEmail" placeholder="you@company.com" required>
+            </div>
+            <div class="form-group">
+              <label for="bizPhone">Phone Number</label>
+              <input type="tel" id="bizPhone" placeholder="+234...">
+            </div>
+            <div class="form-group full">
+              <label for="bizInterest">Area of Interest *</label>
+              <select id="bizInterest" required>
+                <option value="">Select an option</option>
+                <option>Bulk Order</option>
+                <option>Wholesale Supply</option>
+                <option>Corporate Gifts</option>
+                <option>Custom Manufacturing</option>
+                <option>Business Partnership</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="bizMessage">Message *</label>
+              <textarea id="bizMessage" placeholder="Tell us about your requirements: products, quantities, timelines, delivery location..." required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-dark" style="width:100%; justify-content:center; margin-top:1rem;">Submit Business Enquiry <i class="fas fa-paper-plane"></i></button>
+          <p class="form-note">* Required fields. Our business team will contact you within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cta-banner reveal">
+      <div class="section-eyebrow">Prefer to Talk Directly?</div>
+      <h2>Let's Discuss Your Business Needs</h2>
+      <p>Call or WhatsApp our business team for a quick conversation about your requirements.</p>
+      <div class="btn-row">
+        <a href="tel:+2348012345678" class="btn btn-primary"><i class="fas fa-phone"></i> Call Business Team</a>
+        <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I have a business/wholesale enquiry."><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">VEN<span>LIVEL</span></div>
+        <p>Manufacturer of premium leather goods, tailoring equipment, luxury storage and bespoke furniture. Crafted for excellence.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="products.html#tailoring">Tailoring &amp; Accessories</a>
+        <a href="products.html#leather">Leather Goods</a>
+        <a href="products.html#storage">Storage &amp; Organisation</a>
+        <a href="products.html#furniture">Furniture</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="craftsmanship.html">Craftsmanship</a>
+        <a href="custom-orders.html">Custom Orders</a>
+        <a href="business.html">Business &amp; Wholesale</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+2348012345678">+234 801 234 5678</a>
+        <a href="mailto:hello@venlivel.com">hello@venlivel.com</a>
+        <a data-wa="Hello VEN LIVEL, I would like to make an enquiry.">WhatsApp Us</a>
+        <a href="contact.html">Contact Page</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; <span id="year">2025</span> VEN LIVEL. All rights reserved.</div>
+      <div><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a></div>
+    </div>
+  </footer>
+
+  <a class="float-whatsapp" data-wa="Hello VEN LIVEL, I would like to make an enquiry." target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

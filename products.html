@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — VEN LIVEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="contact-strip">
+      <a href="tel:+2348012345678"><i class="fas fa-phone"></i>+234 801 234 5678</a>
+      <a href="mailto:hello@venlivel.com"><i class="fas fa-envelope"></i>hello@venlivel.com</a>
+    </div>
+    <div>Official Brand &amp; Product Catalogue</div>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="logo">VEN<span>LIVEL</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="collections.html">Collections</a>
+        <a href="about.html">About Us</a>
+        <a href="craftsmanship.html">Craftsmanship</a>
+        <a href="custom-orders.html">Custom Orders</a>
+        <a href="business.html">Business</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="whatsapp-btn" data-wa="Hello VEN LIVEL, I would like to make an enquiry." target="_blank">
+          <i class="fab fa-whatsapp"></i><span>WhatsApp Us</span>
+        </a>
+        <button class="hamburger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="section-eyebrow">Our Catalogue</div>
+    <h1>All Products</h1>
+    <p>Browse our complete range of manufactured goods. Every item is available to order via phone or WhatsApp.</p>
+  </section>
+
+  <section>
+    <div class="search-wrap">
+      <i class="fas fa-search"></i>
+      <input type="text" id="productSearch" placeholder="Search products...">
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="tailoring">Tailoring &amp; Accessories</button>
+      <button class="filter-btn" data-filter="leather">Leather Goods</button>
+      <button class="filter-btn" data-filter="storage">Storage &amp; Organisation</button>
+      <button class="filter-btn" data-filter="furniture">Furniture</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <!-- Tailoring -->
+      <div class="product-card" data-category="tailoring" id="tailoring">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop" alt="Professional Tailor's Ironing Kit"></div>
+        <div class="product-info">
+          <div class="product-cat">Tailoring</div>
+          <h3>Professional Tailor's Ironing Kit</h3>
+          <p>Complete pressing kit with industrial iron, heat-resistant mat, pressing cloths and precision tools. Ideal for professional tailors.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Professional Tailor's Ironing Kit."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-category="tailoring">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=800&auto=format&fit=crop" alt="Professional Pressing Equipment"></div>
+        <div class="product-info">
+          <div class="product-cat">Tailoring</div>
+          <h3>Professional Pressing Equipment</h3>
+          <p>Heavy-duty pressing machines and steam stations for garment finishing at scale.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Professional Pressing Equipment."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-category="tailoring">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?q=80&w=800&auto=format&fit=crop" alt="Ironing Board"></div>
+        <div class="product-info">
+          <div class="product-cat">Tailoring</div>
+          <h3>Professional Ironing Board</h3>
+          <p>Sturdy, height-adjustable ironing board with heat-resistant cover and steam-safe frame.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Professional Ironing Board."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Leather Goods -->
+      <div class="product-card" data-category="leather" id="leather">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=800&auto=format&fit=crop" alt="Executive Leather Briefcase"></div>
+        <div class="product-info">
+          <div class="product-cat">Leather Goods</div>
+          <h3>Executive Leather Briefcase</h3>
+          <p>Full-grain leather briefcase with padded laptop compartment, brass hardware and detachable shoulder strap.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Executive Leather Briefcase."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-category="leather">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?q=80&w=800&auto=format&fit=crop" alt="Leather Tote Bag"></div>
+        <div class="product-info">
+          <div class="product-cat">Leather Goods</div>
+          <h3>Leather Tote Bag</h3>
+          <p>Spacious handcrafted tote in premium Italian leather with interior pockets and magnetic closure.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Leather Tote Bag."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-category="leather">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1627123424574-724758594e93?q=80&w=800&auto=format&fit=crop" alt="Leather Wallet"></div>
+        <div class="product-info">
+          <div class="product-cat">Leather Goods</div>
+          <h3>Bifold Leather Wallet</h3>
+          <p>Slim bifold wallet in vegetable-tanned leather with RFID protection and multiple card slots.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Bifold Leather Wallet."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-category="leather">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=800&auto=format&fit=crop" alt="Leather Travel Accessories"></div>
+        <div class="product-info">
+          <div class="product-cat">Leather Goods</div>
+          <h3>Leather Travel Set</h3>
+          <p>Matching passport holder, luggage tag and travel pouch in premium leather.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Leather Travel Set."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Storage & Organisation -->
+      <div class="product-card" data-category="storage" id="storage">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?q=80&w=800&auto=format&fit=crop" alt="Luxury Watch Box"></div>
+        <div class="product-info">
+          <div class="product-cat">Storage &amp; Organisation</div>
+          <h3>Luxury Watch Box (12 Slots)</h3>
+          <p>Velvet-lined watch box with glass display lid, secure lock and removable cushions.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Luxury Watch Box (12 Slots)."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-category="storage">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1600857062241-98e5dba7f214?q=80&w=800&auto=format&fit=crop" alt="Jewellery Box"></div>
+        <div class="product-info">
+          <div class="product-cat">Storage &amp; Organisation</div>
+          <h3>Luxury Jewellery Box</h3>
+          <p>Multi-tier jewellery box with velvet interior, mirror and secure clasp.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Luxury Jewellery Box."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-category="storage">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=800&auto=format&fit=crop" alt="Luxury Storage Case"></div>
+        <div class="product-info">
+          <div class="product-cat">Storage &amp; Organisation</div>
+          <h3>Luxury Storage Case</h3>
+          <p>Hard-shell storage case with custom foam inserts for watches, jewellery or small valuables.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Luxury Storage Case."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Furniture -->
+      <div class="product-card" data-category="furniture" id="furniture">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?q=80&w=800&auto=format&fit=crop" alt="Custom Executive Desk"></div>
+        <div class="product-info">
+          <div class="product-cat">Furniture</div>
+          <h3>Custom Executive Desk</h3>
+          <p>Handcrafted executive desk in solid walnut with leather inlay and integrated cable management.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Custom Executive Desk."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-category="furniture">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=800&auto=format&fit=crop" alt="Home Furniture"></div>
+        <div class="product-info">
+          <div class="product-cat">Furniture</div>
+          <h3>Living Room Collection</h3>
+          <p>Custom sofas, coffee tables and shelving units designed to match your interior.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Living Room Collection."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-category="furniture">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=800&auto=format&fit=crop" alt="Office Furniture"></div>
+        <div class="product-info">
+          <div class="product-cat">Furniture</div>
+          <h3>Office Furniture Suite</h3>
+          <p>Complete office fit-outs including desks, chairs, cabinets and conference tables.</p>
+          <div class="product-actions">
+            <a href="tel:+2348012345678" class="btn btn-dark"><i class="fas fa-phone"></i> Call to Order</a>
+            <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I am interested in ordering the Office Furniture Suite."><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cta-banner reveal">
+      <div class="section-eyebrow">Need Something Specific?</div>
+      <h2>Can't Find What You're Looking For?</h2>
+      <p>We manufacture to order. Tell us your requirements and we'll build it for you.</p>
+      <div class="btn-row">
+        <a href="custom-orders.html" class="btn btn-primary">Request a Custom Order</a>
+        <a class="btn btn-whatsapp" data-wa="Hello VEN LIVEL, I have a custom product enquiry."><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">VEN<span>LIVEL</span></div>
+        <p>Manufacturer of premium leather goods, tailoring equipment, luxury storage and bespoke furniture. Crafted for excellence.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="products.html#tailoring">Tailoring &amp; Accessories</a>
+        <a href="products.html#leather">Leather Goods</a>
+        <a href="products.html#storage">Storage &amp; Organisation</a>
+        <a href="products.html#furniture">Furniture</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="craftsmanship.html">Craftsmanship</a>
+        <a href="custom-orders.html">Custom Orders</a>
+        <a href="business.html">Business &amp; Wholesale</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+2348012345678">+234 801 234 5678</a>
+        <a href="mailto:hello@venlivel.com">hello@venlivel.com</a>
+        <a data-wa="Hello VEN LIVEL, I would like to make an enquiry.">WhatsApp Us</a>
+        <a href="contact.html">Contact Page</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; <span id="year">2025</span> VEN LIVEL. All rights reserved.</div>
+      <div><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a></div>
+    </div>
+  </footer>
+
+  <a class="float-whatsapp" data-wa="Hello VEN LIVEL, I would like to make an enquiry." target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
